@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoyFrame - Personal Website</title>
+    <link rel="icon" type="image/png" href="JoyFrame.png">
+    <meta name="description" content="Creative Designer & Developer crafting beautiful digital experiences with passion and precision">
+    
+    <!-- Google Fonts - Clean, modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVIGATION HEADER -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <!-- Logo/Brand -->
+            <div class="nav__brand">
+                <a href="#home">JoyFrame</a>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#home" class="nav__link">Home</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#projects" class="nav__link">Projects</a></li>
+                <li><a href="#skills" class="nav__link">Skills</a></li>
+                <li><a href="#contact" class="nav__link">Contact</a></li>
+            </ul>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <!-- Organic Background Shapes - Inspired by the reference image -->
+            <div class="hero__shapes">
+                <div class="shape shape--1"></div>
+                <div class="shape shape--2"></div>
+                <div class="shape shape--3"></div>
+                <div class="shape shape--4"></div>
+                <div class="floating-circle floating-circle--1"></div>
+                <div class="floating-circle floating-circle--2"></div>
+            </div>
+            
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Hello, I'm <span class="hero__name">Christine Maravilla</span>
+                </h1>
+                <p class="hero__subtitle">
+                    Creative Designer & Developer dedicated to building meaningful and visually engaging digital creations
+                </p>
+                
+                <!-- Call-to-Action Buttons -->
+                <div class="hero__buttons">
+                    <a href="#projects" class="btn btn--primary">See My Projects</a>
+                    <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <div class="scroll-indicator__mouse">
+                    <div class="scroll-indicator__wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section__title">About Me</h2>
+                
+               <div class="about__content">
+                    <div class="about__image">
+                        <!-- Placeholder for profile photo -->
+                        <div class="about__photo">
+                            <div class="photo-placeholder">
+                                <img src="me1.png" alt="Christine Joy Maravilla" class="profile-img">
+        
+                            </div>
+                        </div>
+                    </div> 
+                    
+                    <div class="about__text">
+                        <h3 class="about__subtitle">Hello! I'm a Creative Designer and Developer</h3>
+                        <p>
+                            I’m a growing designer and developer who loves exploring, learning, and creating. 
+                            I may not be an expert yet, but I’m curious, resilient, and always eager to improve. 
+                            I enjoy transforming ideas into clear, meaningful designs and building solutions 
+                            that are both simple and effective.
+                        </p>
+                        <p>
+                            Outside of coding and designing, I love discovering new tools, sketching fresh concepts, 
+                            and enjoying a calming cup of matcha. I believe that design and development should not 
+                            only look good but also serve a purpose, connecting people with digital experiences 
+                            that truly matter.
+                        </p>
+                        
+                        <!-- Resume Download Button -->
+                        <a href="#" class="btn btn--outline" id="resume-btn">
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <h2 class="section__title">Projects</h2>
+                <p class="section__subtitle">A collection of my latest creations and innovative works</p>
+                
+                <div class="projects__grid">
+                    <!-- Project 1 -->
+                    <div class="project__card">
+                        <div class="project__image">
+                            <div class="image-placeholder">
+                                <img src="local-market.png" alt="Project Icon" class="project-icon">
+                            </div>
+                        </div>
+                        <div class="project__content">
+                    <h3 class="project__title">LokalLink PH</h3>
+                    <p class="project__description">
+                        Ideated <strong>LokalLink PH</strong>, a platform designed to connect local producers with buyers in Region 6. 
+                        Focused on promoting authenticity, transparency, and community empowerment for small-scale local artisans. The concept leverages lightweight blockchain verification to ensure product authenticity, 
+                        provide market insights, and support sustainable growth while celebrating Filipino cultural heritage.
+                    </p>
+                    <div class="project__tags">
+                        <span class="tag">Ideation</span>
+                        <span class="tag">Community Impact</span>
+                        <span class="tag">Blockchain Concept</span>
+                    </div>
+                    <div class="project__links">
+                        <a href="#" class="btn btn--small">View Concept</a>
+                        <a href="#" class="btn btn--outline btn--small">Details</a>
+                    </div>
+                </div>
+            </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project__card">
+                        <div class="project__image">
+                            <div class="image-placeholder">
+                                <img src="co-working.png" alt="Project Icon" class="project-icon">
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">HabiWork</h3>
+                            <p class="project__description">
+                                Contributed to <strong>HabiWork</strong>, an AI-powered platform that dynamically assembles project-ready teams 
+                                from freelancers, cooperatives, or training graduates. Focused on enhancing collaboration, inclusivity, 
+                                and access to digital work for SMEs and underserved communities.
+                            </p>
+                            <div class="project__tags">
+                                <span class="tag">AI</span>
+                                <span class="tag">Collaboration</span>
+                                <span class="tag">Inclusive Tech</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="#" class="btn btn--small">View Live</a>
+                                <a href="#" class="btn btn--outline btn--small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <!-- Project 3 -->
+                    <div class="project__card">
+                        <div class="project__image">
+                            <div class="image-placeholder">
+                                <img src="portfolio.png" alt="Project Icon" class="project-icon">
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Personal Portfolio Website</h3>
+                            <p class="project__description">
+                                A simple <strong>portfolio website</strong> I built to share my projects, learning journey, and skills. 
+                                I focused on making it easy to navigate, responsive on different devices, and visually clean, 
+                                while practicing my HTML, CSS, and JavaScript skills.
+                            </p>
+                            <div class="project__tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project__links">
+                                <a href="#" class="btn btn--small">View Live</a>
+                                <a href="#" class="btn btn--outline btn--small">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section class="achievements" id="achievements">
+        <div class="container">
+            <h2 class="section__title">Achievements</h2>
+            <p class="section__subtitle">Milestones that shaped my journey</p>
+
+            <div class="achievements__timeline">
+           
+                <!-- Achievement 1 -->
+            <div class="achievement__card">
+                <div class="achievement__year">2025</div>
+                <div class="achievement__content">
+                    <h3 class="achievement__title">Komsai Hack 2025: DemocraTech</h3>
+                    <p class="achievement__description">
+                        Secured <strong>3rd Place</strong> at the University of the Philippines Visayas for developing an 
+                        innovative civic-tech game that promotes democracy, governance, and civic awareness.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Achievement 2 -->
+            <div class="achievement__card">
+                <div class="achievement__year">2025</div>
+                <div class="achievement__content">
+                    <h3 class="achievement__title">SIKAPTala Hackathon</h3>
+                    <p class="achievement__description">
+                        Recognized as a <strong>Top 10 Finalist</strong> for pitching <em>Láran</em>, an educational game blending gamification, 
+                        offline-first design, and cultural context to support learning in Region 6. 
+                        Earned recognition at the national event hosted by DLSU–Dasmariñas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Achievement 3 -->
+            <div class="achievement__card">
+                <div class="achievement__year">2023–2025</div>
+                <div class="achievement__content">
+                    <h3 class="achievement__title">Academic Excellence</h3>
+                    <p class="achievement__description">
+                        Consistently achieved strong academic performance in <strong>Computer Science core subjects</strong>, reflecting dedication and steady growth throughout my studies.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Achievement 4 -->
+            <div class="achievement__card">
+                <div class="achievement__year">2024</div>
+                <div class="achievement__content">
+                    <h3 class="achievement__title">Cisco Networking Academy</h3>
+                    <p class="achievement__description">
+                        Earned certifications in <strong>Introduction to IoT</strong> and 
+                        <strong>Using Computer and Mobile Devices</strong>, strengthening my foundation in networking and digital literacy.
+                    </p>
+                </div>
+            </div>
+
+
+            </div>
+        </div>
+        </section>
+
+
+            <!-- SKILLS SECTION -->
+            <section class="skills" id="skills">
+                <div class="container">
+                    <h2 class="section__title">Skills</h2>
+                    
+                    <div class="skills__grid">
+                        <!-- Skill Item 1 -->
+                        <div class="skills__item">
+                            <div class="skills__icon">
+                                <img src="Programming.png" alt="Programming Icon">
+                            </div>
+                            <h3 class="skills__name">Programming & Development</h3>
+                            <p class="skills__level">Python, C++, HTML & CSS</p>
+                        </div>
+
+                        <!-- Skill Item 2 -->
+                        <div class="skills__item">
+                            <div class="skills__icon">
+                                <img src="Design.png" alt="Design Icon">
+                            </div>
+                            <h3 class="skills__name">Design</h3>
+                            <p class="skills__level">Canva, Figma, UI/UX Basics</p>
+                        </div>
+
+                        <!-- Skill Item 3 -->
+                        <div class="skills__item">
+                            <div class="skills__icon">
+                                <img src="PS.png" alt="PS Icon">
+                            </div>
+                            <h3 class="skills__name">Problem Solving</h3>
+                            <p class="skills__level">Algorithm Design, Debugging, Logical Thinking</p>
+                        </div>
+
+                        <!-- Skill Item 4 -->
+                        <div class="skills__item">
+                            <div class="skills__icon">
+                                <img src="DH.png" alt="DH Icon">
+                            </div>
+                            <h3 class="skills__name">Data Handling</h3>
+                            <p class="skills__level">Excel, Pandas, Data Visualization</p>
+                        </div>
+
+                        <!-- Skill Item 5 -->
+                        <div class="skills__item">
+                            <div class="skills__icon">
+                                <img src="Communication.png" alt="Communication Icon">
+                            </div>
+                            <h3 class="skills__name">Communication</h3>
+                            <p class="skills__level">Documentation, Presentations, Teamwork</p>
+                        </div>
+
+                        <!-- Skill Item 6 -->
+                        <div class="skills__item">
+                            <div class="skills__icon">
+                                <img src="Adaptability.png" alt="Adaptability Icon">
+                            </div>
+                            <h3 class="skills__name">Adaptability</h3>
+                            <p class="skills__level">Continuous Learning, Resilience, Self-Discipline</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+        <!-- EDUCATION SECTION -->
+        <section class="education" id="education">
+            <div class="container">
+                <h2 class="section__title">Education</h2>
+                
+                <div class="education__grid">
+                <!-- Education Item 1 -->
+                <div class="education__item">
+                    <div class="education__year">2023 - 2025</div>
+                    <h3 class="education__degree">Bachelor of Science in Computer Science</h3>
+                    <p class="education__school">West Visayas State University</p>
+                    <p class="education__description">
+                        Focused on <strong>software development</strong>, <strong>algorithms</strong>, and <strong>system design</strong> 
+                        while completing diverse academic projects. Developed intelligent systems like <em>CircuitAlert</em> and <em>PlantPulse</em>, 
+                        productivity tools such as <em>Ant-Genda</em>, <em>BOOKIFY</em>, and <em>Unravel Me</em>, and practical applications including 
+                        <em>SafeCode</em>,  <em>VendTure</em>, and <em>QrderUp</em>. These works highlight creativity, technical expertise, and the ability to build 
+                        user-centered solutions across multiple domains.
+                    </p>
+                </div>
+
+                <!-- Education Item 2 -->
+                <div class="education__item">
+                    <div class="education__year">2025</div>
+                    <h3 class="education__degree">Hackathon & Project-Based Learning</h3>
+                    <p class="education__school">
+                        <strong>SIKAPTala 2025</strong>: The National CS & IT Competition – Hackathon
+                    </p>
+                    <p class="education__description">
+                        Competed in <strong>SIKAPTala 2025</strong> during the 
+                        <em>“SkiLab ng Impormasyon, Kompyuter, at Algoritmo Patungo sa mga Tala”</em>, 
+                        organized by De La Salle University – Dasmariñas. Pitched <em>Láran</em>, an educational game merging 
+                        play and wisdom to improve reading comprehension and language fluency in Region 6. The project applied 
+                        gamification, offline-first features, and culturally relevant content to deliver accessible and engaging learning.
+                    </p>
+                </div>
+                    
+                    
+                <!-- Education Item 3 -->
+                <div class="education__item">
+                    <div class="education__year">2024</div>
+                    <h3 class="education__degree">Specialized Coursework & Certifications</h3>
+                    <p class="education__school">Cisco Networking Academy</p>
+                    <p class="education__description">
+                        Completed specialized training in <strong>Introduction to Internet of Things (IoT)</strong> and 
+                        <strong>Using Computer and Mobile Devices</strong>. These certifications strengthened my foundation in 
+                        emerging technologies, networked systems, and practical digital skills, 
+                        supporting both academic projects and real-world applications in computer science.
+                    </p>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section__title">Get In Touch</h2>
+                <p class="section__subtitle">Let's collaborate and create something amazing together</p>
+                
+                <div class="contact__content">
+                    <!-- Contact Form -->
+                    <div class="contact__form-container">
+                        <form class="contact__form" id="contact-form">
+                            <div class="form__group">
+                                <label for="name" class="form__label">Name</label>
+                                <input type="text" id="name" name="name" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="email" class="form__label">Email</label>
+                                <input type="email" id="email" name="email" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="subject" class="form__label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form__input" required>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="message" class="form__label">Message</label>
+                                <textarea id="message" name="message" class="form__textarea" rows="5" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <h4>Email</h4>
+                            <a href="mailto:alex@example.com">christinejoymaravilla2404@gmail.com</a>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <h4>Phone</h4>
+                            <a href="tel:+1234567890">+63 (946) 134-0775</a>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <h4>Social</h4>
+                            <div class="social__links">
+                                <a href="#" class="social__link">LinkedIn</a>
+                                <a href="#" class="social__link">GitHub</a>
+                                <a href="#" class="social__link">Twitter</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <!-- Clean footer with copyright and quick links -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Info -->
+                <div class="footer-info">
+                    <h3>Christine Maravilla</h3>
+                    <p>Creating digital experiences that make a difference.</p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>christinejoymaravilla2404@gmail.com</p>
+                    <p>+63 (946) 134-0775</p>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Christine Maravilla. All rights reserved.</p>
+                <p>Designed & Built with love.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript for Interactive Features -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('nav__menu--active');
+            navToggle.classList.toggle('nav__toggle--active');
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.classList.add('header--scrolled');
+            } else {
+                header.classList.remove('header--scrolled');
+            }
+        });
+
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Add form submission logic here
+            alert('Thank you for your message! I\'ll get back to you soon.');
+        });
+
+        // Resume download button
+        document.getElementById('resume-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            // Add resume download logic here
+            alert('Resume download would start here');
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe sections for animation
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+
+        // Initial animation for hero
+        window.addEventListener('load', () => {
+            document.querySelector('.hero').style.opacity = '1';
+            document.querySelector('.hero').style.transform = 'translateY(0)';
+        });
+    </script>
+</body>
+</html>
