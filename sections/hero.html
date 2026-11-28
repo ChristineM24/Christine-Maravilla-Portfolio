@@ -1,0 +1,69 @@
+<section class="hero" aria-labelledby="hero-title">
+  <svg
+    class="wave"
+    viewBox="0 730 990 211"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <defs>
+      <linearGradient id="mobile-wave-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="black"/>
+        <stop offset="20%" stop-color="white"/>
+      </linearGradient>
+
+      <mask
+        id="mobile-wave-mask"
+        maskUnits="userSpaceOnUse"
+        x="0"
+        y="730"
+        width="990"
+        height="211"
+      >
+        <rect
+          x="0"
+          y="730"
+          width="990"
+          height="211"
+          fill="url(#mobile-wave-fade)"
+        />
+      </mask>
+    </defs>
+
+    <image
+      href="assets/hero-reference.png"
+      x="0"
+      y="0"
+      width="1672"
+      height="941"
+      preserveAspectRatio="none"
+      mask="url(#mobile-wave-mask)"
+    />
+  </svg>
+
+  <div class="hero-layout">
+    <div class="hero-copy">
+      <h1 id="hero-title">Christine Joy<br>D. Maravilla</h1>
+
+      <p>
+        I’m a Computer Science student exploring how AI research can translate into meaningful, 
+        practical, and user-centered products.
+      </p>
+
+      <div class="actions">
+        <a class="button primary" href="#projects">View projects</a>
+        <a class="button secondary" href="assets/resume.pdf">View résumé</a>
+      </div>
+    </div>
+
+    <div class="portrait">
+      <div class="portrait-front">
+        <img
+          class="profile-photo"
+          src="assets/profile.jpg"
+          alt="Christine Joy D. Maravilla"
+        >
+      </div>
+    </div>
+  </div>
+</section>
