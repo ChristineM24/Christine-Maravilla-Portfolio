@@ -1,1 +1,103 @@
-<section id="contact" tabindex="-1"></section>
+<section
+  id="contact"
+  class="contact-section"
+  aria-labelledby="contact-title"
+  tabindex="-1"
+>
+  <div class="contact-inner">
+    <div class="contact-layout">
+      <div class="contact-copy">
+        <h2 id="contact-title">Let’s connect.</h2>
+
+        <p>
+          Have an internship opportunity or a collaborative project in mind?
+          I’d love to hear about it.
+        </p>
+
+        <a
+          class="contact-direct-email"
+          href="mailto:christinejoy.maravilla@wvsu.edu.ph"
+        >
+          christinejoy.maravilla@<wbr>wvsu.edu.ph
+        </a>
+
+        <ul class="contact-profile-links" aria-label="Profile and résumé">
+          <li><a href="https://github.com/ChristineM24">GitHub</a></li>
+          <li><a href="assets/resume.pdf">Résumé (PDF)</a></li>
+          <!-- Add your LinkedIn link here when you have the profile URL. -->
+        </ul>
+      </div>
+
+      <form
+        class="message-form"
+        action="https://formspree.io/f/YOUR_FORM_ID"
+        method="post"
+        aria-labelledby="message-title"
+      >
+        <h3 id="message-title">Send a message</h3>
+
+        <div class="message-field">
+          <label for="contact-name">Name</label>
+          <input
+            id="contact-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="message-field">
+          <label for="contact-email">Email</label>
+          <input
+            id="contact-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="message-field">
+          <label for="contact-message">Message</label>
+          <textarea
+            id="contact-message"
+            name="message"
+            rows="4"
+            required
+          ></textarea>
+        </div>
+
+        <button class="message-submit" type="submit">Send message</button>
+      </form>
+    </div>
+  </div>
+
+  <svg
+    class="contact-wave"
+    viewBox="0 0 1440 200"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <defs>
+      <linearGradient id="contact-spectrum">
+        <stop stop-color="#c39a76"/>
+        <stop offset=".48" stop-color="#d6c29d"/>
+        <stop offset="1" stop-color="#aeba98"/>
+      </linearGradient>
+
+      <g id="contact-strands" fill="none" stroke="url(#contact-spectrum)">
+        <path d="M-60 20 C160 36 255 199 526 162 S900 42 1110 100 S1350 222 1500 138"/>
+        <path d="M-60 37 C164 43 275 190 531 159 S893 53 1115 94 S1350 215 1500 149"/>
+        <path d="M-60 54 C168 50 295 181 536 156 S886 64 1120 88 S1350 208 1500 160"/>
+        <path d="M-60 71 C172 57 315 172 541 153 S879 75 1125 82 S1350 201 1500 171"/>
+      </g>
+    </defs>
+
+    <use href="#contact-strands"/>
+    <use href="#contact-strands" transform="translate(0 5)"/>
+    <use href="#contact-strands" transform="translate(0 10)"/>
+    <use href="#contact-strands" transform="translate(0 15)"/>
+  </svg>
+</section>

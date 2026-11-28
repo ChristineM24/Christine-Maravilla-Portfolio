@@ -10,6 +10,7 @@ async function readSection(name) {
 }
 
 const navbar = await readSection("navbar");
+const footer = await readSection("footer");
 const content = await Promise.all(sections.map(readSection));
 content.splice(sections.indexOf("about"), 0, "<!-- Add the About section here. -->");
 
@@ -27,6 +28,7 @@ ${navbar}
 <main>
 ${content.join("\n\n")}
 </main>
+${footer}
 </body>
 </html>
 `;
