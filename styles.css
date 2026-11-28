@@ -1444,38 +1444,21 @@ a:focus-visible {
     gap: 1.6rem;
   }
 }
+/* Full-width footer */
 
-.contact-footer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: .25rem 1.5rem;
-  margin-top: clamp(3rem, 6vw, 5rem);
-  padding-top: .65rem;
-  border-top: 1px solid #b8c4ab66;
-  color: #f7f4ec;
-}
-
-.contact-footer small {
-  font-size: .875rem;
-  line-height: 1.5;
-}
-
-.contact-footer a {
-  display: inline-flex;
-  align-items: center;
-  gap: .45rem;
-  min-height: 44px;
-  color: inherit;
-  font-size: .95rem;
-  font-weight: 650;
-}
-/* Full-width footer matching the navbar */
 .site-footer {
+  position: relative;
   background: var(--ivory, #f6f4ee);
   color: var(--chocolate, #482816);
   border-top: 1px solid #d8cdbf;
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2px;
+  background: linear-gradient(90deg, #a8b39a, #d5c6ae 55%, #b18d73);
 }
 
 .site-footer-inner {
@@ -1483,42 +1466,104 @@ a:focus-visible {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: .25rem 1.5rem;
+  gap: .75rem 2rem;
   width: 100%;
   max-width: var(--page-width, 115rem);
   min-height: var(--nav-height, 4rem);
   margin-inline: auto;
-  padding: .5rem var(--gutter, 5vw);
+  padding: 1rem var(--gutter, 5vw);
 }
+
+/* Name and copyright */
 
 .site-footer-credit {
-  font-size: clamp(.875rem, 1.1vw, 1rem);
-  font-weight: 600;
-  line-height: 1.5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .75rem;
+  line-height: 1.35;
 }
 
-.site-footer-top {
+.site-footer-credit strong {
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  letter-spacing: -.025em;
+}
+
+.site-footer-credit span {
+  color: #575c52;
+  font-size: .875rem;
+}
+
+/* Footer navigation */
+
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .25rem 1rem;
+}
+
+.site-footer-links a {
   display: inline-flex;
   align-items: center;
-  gap: .5rem;
+  justify-content: center;
   min-height: 44px;
-  color: inherit;
   font-size: .95rem;
   font-weight: 700;
 }
 
+.site-footer-projects {
+  padding-inline: .25rem;
+  color: #394c39;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+.site-footer-top {
+  gap: .65rem;
+  padding: .55rem 1rem;
+  border-radius: .65rem;
+  background: #414e37;
+  color: #faf7ef;
+  text-decoration: none;
+}
+
 .site-footer-top span {
-  color: var(--olive, #414e37);
+  font-size: 1.15em;
+  line-height: 1;
+}
+
+.site-footer-links a:focus-visible {
+  outline: 3px solid #284d75;
+  outline-offset: 3px;
 }
 
 @media (hover: hover) {
+  .site-footer-projects:hover {
+    color: #482816;
+  }
+
   .site-footer-top:hover {
-    text-decoration: underline;
-    text-underline-offset: .2em;
+    background: #30402c;
   }
 }
 
-/* Match the navbar's desktop right margin. */
+/* Give both links their own row on phones. */
+
+@media (max-width: 36rem) {
+  .site-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-footer-links {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Align the button with the navbar's desktop right edge. */
+
 @media (min-width: 56.01rem),
        (min-width: 47.51rem) and (orientation: landscape) {
   .site-footer-inner {
